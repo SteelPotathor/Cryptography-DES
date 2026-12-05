@@ -1,1 +1,0 @@
-typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"<Unnamed>","l":"DES"},{"p":"<Unnamed>","l":"GUI"},{"p":"<Unnamed>","l":"TestDes"},{"p":"<Unnamed>","l":"TripleDES"}];updateSearchResults();

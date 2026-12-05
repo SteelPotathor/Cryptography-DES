@@ -1,0 +1,6 @@
+
+# IDE and build output (added during cleanup)
+.idea/
+*.iml
+out/
+doc/
